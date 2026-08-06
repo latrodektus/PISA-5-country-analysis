@@ -1,0 +1,417 @@
+country,item,item_label,tech_gap,stem_aspiration_gap
+THAILAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.507,-0.035
+THAILAND,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.008,-0.035
+THAILAND,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.105,-0.035
+THAILAND,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.23,-0.035
+THAILAND,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.029,-0.035
+THAILAND,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.188,-0.035
+THAILAND,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.174,-0.035
+THAILAND,ic177_tt,Total Time: IC177,673.296,-0.035
+BRAZIL,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.579,-0.048
+BRAZIL,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.189,-0.048
+BRAZIL,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.068,-0.048
+BRAZIL,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.029,-0.048
+BRAZIL,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.105,-0.048
+BRAZIL,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",0.035,-0.048
+BRAZIL,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.074,-0.048
+BRAZIL,ic177_tt,Total Time: IC177,408.275,-0.048
+UNITED STATES,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.685,-0.09
+UNITED STATES,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.17,-0.09
+UNITED STATES,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.081,-0.09
+UNITED STATES,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.26,-0.09
+UNITED STATES,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.147,-0.09
+UNITED STATES,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.176,-0.09
+UNITED STATES,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.09,-0.09
+UNITED STATES,ic177_tt,Total Time: IC177,160.576,-0.09
+ITALY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.757,-0.097
+ITALY,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.226,-0.097
+ITALY,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.077,-0.097
+ITALY,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.226,-0.097
+ITALY,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.086,-0.097
+ITALY,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.173,-0.097
+ITALY,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.126,-0.097
+ITALY,ic177_tt,Total Time: IC177,697.399,-0.097
+LATVIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.989,-0.111
+LATVIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.427,-0.111
+LATVIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.055,-0.111
+LATVIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.197,-0.111
+LATVIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.143,-0.111
+LATVIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.118,-0.111
+LATVIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.138,-0.111
+LATVIA,ic177_tt,Total Time: IC177,343.756,-0.111
+ALBANIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.613,-0.041
+ALBANIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.506,-0.041
+ALBANIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.446,-0.041
+ALBANIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.5,-0.041
+ALBANIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.455,-0.041
+ALBANIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.441,-0.041
+ALBANIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.469,-0.041
+ALBANIA,ic177_tt,Total Time: IC177,495.802,-0.041
+MACAO (CHINA),ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.543,-0.071
+MACAO (CHINA),ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.103,-0.071
+MACAO (CHINA),ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.036,-0.071
+MACAO (CHINA),ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.069,-0.071
+MACAO (CHINA),ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.123,-0.071
+MACAO (CHINA),ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.064,-0.071
+MACAO (CHINA),ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.045,-0.071
+MACAO (CHINA),ic177_tt,Total Time: IC177,450.144,-0.071
+GREECE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.806,-0.047
+GREECE,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.071,-0.047
+GREECE,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.142,-0.047
+GREECE,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.42,-0.047
+GREECE,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.128,-0.047
+GREECE,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.381,-0.047
+GREECE,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.36,-0.047
+GREECE,ic177_tt,Total Time: IC177,523.272,-0.047
+SWITZERLAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.999,-0.059
+SWITZERLAND,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.017,-0.059
+SWITZERLAND,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.126,-0.059
+SWITZERLAND,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.367,-0.059
+SWITZERLAND,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.137,-0.059
+SWITZERLAND,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.41,-0.059
+SWITZERLAND,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.294,-0.059
+SWITZERLAND,ic177_tt,Total Time: IC177,468.693,-0.059
+SWEDEN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.829,-0.069
+SWEDEN,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.145,-0.069
+SWEDEN,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.144,-0.069
+SWEDEN,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.371,-0.069
+SWEDEN,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.009,-0.069
+SWEDEN,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.32,-0.069
+SWEDEN,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.428,-0.069
+SWEDEN,ic177_tt,Total Time: IC177,458.755,-0.069
+CZECH REPUBLIC,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.314,-0.084
+CZECH REPUBLIC,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.055,-0.084
+CZECH REPUBLIC,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.197,-0.084
+CZECH REPUBLIC,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.442,-0.084
+CZECH REPUBLIC,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.266,-0.084
+CZECH REPUBLIC,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.298,-0.084
+CZECH REPUBLIC,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.38,-0.084
+CZECH REPUBLIC,ic177_tt,Total Time: IC177,678.717,-0.084
+HONG KONG (CHINA),ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.709,-0.077
+HONG KONG (CHINA),ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.006,-0.077
+HONG KONG (CHINA),ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.239,-0.077
+HONG KONG (CHINA),ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.276,-0.077
+HONG KONG (CHINA),ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.066,-0.077
+HONG KONG (CHINA),ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.264,-0.077
+HONG KONG (CHINA),ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.325,-0.077
+HONG KONG (CHINA),ic177_tt,Total Time: IC177,523.277,-0.077
+ARGENTINA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.458,-0.053
+ARGENTINA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.101,-0.053
+ARGENTINA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.038,-0.053
+ARGENTINA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.132,-0.053
+ARGENTINA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.089,-0.053
+ARGENTINA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.015,-0.053
+ARGENTINA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.028,-0.053
+ARGENTINA,ic177_tt,Total Time: IC177,352.581,-0.053
+COSTA RICA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.909,-0.076
+COSTA RICA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.174,-0.076
+COSTA RICA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.051,-0.076
+COSTA RICA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.25,-0.076
+COSTA RICA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.011,-0.076
+COSTA RICA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.102,-0.076
+COSTA RICA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.268,-0.076
+COSTA RICA,ic177_tt,Total Time: IC177,273.416,-0.076
+DENMARK,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.008,-0.068
+DENMARK,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.323,-0.068
+DENMARK,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.147,-0.068
+DENMARK,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.176,-0.068
+DENMARK,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.162,-0.068
+DENMARK,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.284,-0.068
+DENMARK,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.292,-0.068
+DENMARK,ic177_tt,Total Time: IC177,268.948,-0.068
+SLOVAK REPUBLIC,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.072,-0.096
+SLOVAK REPUBLIC,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.116,-0.096
+SLOVAK REPUBLIC,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.186,-0.096
+SLOVAK REPUBLIC,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.376,-0.096
+SLOVAK REPUBLIC,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.088,-0.096
+SLOVAK REPUBLIC,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.401,-0.096
+SLOVAK REPUBLIC,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.498,-0.096
+SLOVAK REPUBLIC,ic177_tt,Total Time: IC177,584.251,-0.096
+BELGIUM,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.948,-0.037
+BELGIUM,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.078,-0.037
+BELGIUM,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.212,-0.037
+BELGIUM,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.329,-0.037
+BELGIUM,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.051,-0.037
+BELGIUM,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.323,-0.037
+BELGIUM,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.17,-0.037
+BELGIUM,ic177_tt,Total Time: IC177,455.436,-0.037
+CHILE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.745,-0.087
+CHILE,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.192,-0.087
+CHILE,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.029,-0.087
+CHILE,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.201,-0.087
+CHILE,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.08,-0.087
+CHILE,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",0.003,-0.087
+CHILE,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.276,-0.087
+CHILE,ic177_tt,Total Time: IC177,251.394,-0.087
+POLAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.751,-0.086
+POLAND,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.202,-0.086
+POLAND,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.029,-0.086
+POLAND,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.315,-0.086
+POLAND,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.036,-0.086
+POLAND,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.24,-0.086
+POLAND,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.357,-0.086
+POLAND,ic177_tt,Total Time: IC177,388.795,-0.086
+IRELAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.954,-0.103
+IRELAND,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.297,-0.103
+IRELAND,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.03,-0.103
+IRELAND,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.162,-0.103
+IRELAND,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.255,-0.103
+IRELAND,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.199,-0.103
+IRELAND,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.175,-0.103
+IRELAND,ic177_tt,Total Time: IC177,257.775,-0.103
+ICELAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.057,-0.019
+ICELAND,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.024,-0.019
+ICELAND,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.49,-0.019
+ICELAND,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.638,-0.019
+ICELAND,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.257,-0.019
+ICELAND,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.626,-0.019
+ICELAND,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.734,-0.019
+ICELAND,ic177_tt,Total Time: IC177,278.752,-0.019
+DOMINICAN REPUBLIC,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.331,-0.05
+DOMINICAN REPUBLIC,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.115,-0.05
+DOMINICAN REPUBLIC,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.091,-0.05
+DOMINICAN REPUBLIC,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.113,-0.05
+DOMINICAN REPUBLIC,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.032,-0.05
+DOMINICAN REPUBLIC,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.023,-0.05
+DOMINICAN REPUBLIC,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.252,-0.05
+DOMINICAN REPUBLIC,ic177_tt,Total Time: IC177,375.138,-0.05
+PANAMA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.431,-0.029
+PANAMA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.078,-0.029
+PANAMA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.098,-0.029
+PANAMA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.175,-0.029
+PANAMA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.06,-0.029
+PANAMA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.064,-0.029
+PANAMA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.136,-0.029
+PANAMA,ic177_tt,Total Time: IC177,100.276,-0.029
+FINLAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.142,-0.051
+FINLAND,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.126,-0.051
+FINLAND,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.175,-0.051
+FINLAND,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.529,-0.051
+FINLAND,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.137,-0.051
+FINLAND,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.561,-0.051
+FINLAND,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.457,-0.051
+FINLAND,ic177_tt,Total Time: IC177,1039.486,-0.051
+JAPAN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.696,-0.088
+JAPAN,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.239,-0.088
+JAPAN,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.114,-0.088
+JAPAN,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.038,-0.088
+JAPAN,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.111,-0.088
+JAPAN,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.07,-0.088
+JAPAN,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.044,-0.088
+JAPAN,ic177_tt,Total Time: IC177,427.426,-0.088
+BRUNEI DARUSSALAM,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.962,-0.153
+BRUNEI DARUSSALAM,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.183,-0.153
+BRUNEI DARUSSALAM,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.036,-0.153
+BRUNEI DARUSSALAM,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.178,-0.153
+BRUNEI DARUSSALAM,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.099,-0.153
+BRUNEI DARUSSALAM,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.046,-0.153
+BRUNEI DARUSSALAM,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.068,-0.153
+BRUNEI DARUSSALAM,ic177_tt,Total Time: IC177,468.991,-0.153
+HUNGARY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.736,-0.126
+HUNGARY,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.294,-0.126
+HUNGARY,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.02,-0.126
+HUNGARY,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.21,-0.126
+HUNGARY,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.234,-0.126
+HUNGARY,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.191,-0.126
+HUNGARY,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.053,-0.126
+HUNGARY,ic177_tt,Total Time: IC177,391.553,-0.126
+SLOVENIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.234,-0.144
+SLOVENIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.008,-0.144
+SLOVENIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.377,-0.144
+SLOVENIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.674,-0.144
+SLOVENIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.22,-0.144
+SLOVENIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.57,-0.144
+SLOVENIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.609,-0.144
+SLOVENIA,ic177_tt,Total Time: IC177,796.312,-0.144
+GEORGIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.697,-0.033
+GEORGIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.042,-0.033
+GEORGIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.156,-0.033
+GEORGIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.288,-0.033
+GEORGIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.21,-0.033
+GEORGIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.218,-0.033
+GEORGIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.299,-0.033
+GEORGIA,ic177_tt,Total Time: IC177,423.667,-0.033
+CHINESE TAIPEI,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.653,-0.124
+CHINESE TAIPEI,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.101,-0.124
+CHINESE TAIPEI,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.098,-0.124
+CHINESE TAIPEI,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.166,-0.124
+CHINESE TAIPEI,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.092,-0.124
+CHINESE TAIPEI,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.169,-0.124
+CHINESE TAIPEI,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.036,-0.124
+CHINESE TAIPEI,ic177_tt,Total Time: IC177,412.163,-0.124
+SINGAPORE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.909,-0.12
+SINGAPORE,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.026,-0.12
+SINGAPORE,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.097,-0.12
+SINGAPORE,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.178,-0.12
+SINGAPORE,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.001,-0.12
+SINGAPORE,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.145,-0.12
+SINGAPORE,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.155,-0.12
+SINGAPORE,ic177_tt,Total Time: IC177,564.183,-0.12
+SPAIN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.719,-0.087
+SPAIN,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.199,-0.087
+SPAIN,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.08,-0.087
+SPAIN,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.272,-0.087
+SPAIN,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.059,-0.087
+SPAIN,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.202,-0.087
+SPAIN,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.285,-0.087
+SPAIN,ic177_tt,Total Time: IC177,1870.314,-0.087
+MOROCCO,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.686,-0.042
+MOROCCO,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.114,-0.042
+MOROCCO,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.192,-0.042
+MOROCCO,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.322,-0.042
+MOROCCO,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.291,-0.042
+MOROCCO,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.258,-0.042
+MOROCCO,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.312,-0.042
+MOROCCO,ic177_tt,Total Time: IC177,515.399,-0.042
+UNITED KINGDOM,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.862,-0.097
+UNITED KINGDOM,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.115,-0.097
+UNITED KINGDOM,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.165,-0.097
+UNITED KINGDOM,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.308,-0.097
+UNITED KINGDOM,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.017,-0.097
+UNITED KINGDOM,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.234,-0.097
+UNITED KINGDOM,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.323,-0.097
+UNITED KINGDOM,ic177_tt,Total Time: IC177,566.112,-0.097
+BULGARIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.5,-0.042
+BULGARIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.057,-0.042
+BULGARIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.16,-0.042
+BULGARIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.258,-0.042
+BULGARIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.038,-0.042
+BULGARIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.192,-0.042
+BULGARIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.201,-0.042
+BULGARIA,ic177_tt,Total Time: IC177,325.601,-0.042
+JORDAN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.061,-0.075
+JORDAN,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.781,-0.075
+JORDAN,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.924,-0.075
+JORDAN,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-1.069,-0.075
+JORDAN,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.976,-0.075
+JORDAN,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-1.079,-0.075
+JORDAN,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-1.065,-0.075
+JORDAN,ic177_tt,Total Time: IC177,1258.937,-0.075
+KOREA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.657,-0.087
+KOREA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.196,-0.087
+KOREA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.125,-0.087
+KOREA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.127,-0.087
+KOREA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.304,-0.087
+KOREA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.198,-0.087
+KOREA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.255,-0.087
+KOREA,ic177_tt,Total Time: IC177,521.515,-0.087
+ISRAEL,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.786,-0.041
+ISRAEL,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.277,-0.041
+ISRAEL,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.212,-0.041
+ISRAEL,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.265,-0.041
+ISRAEL,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.096,-0.041
+ISRAEL,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.397,-0.041
+ISRAEL,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.345,-0.041
+ISRAEL,ic177_tt,Total Time: IC177,389.318,-0.041
+UKRAINIAN REGIONS (18 OF 27),ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.905,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.196,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.015,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.162,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.14,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.053,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.075,-0.071
+UKRAINIAN REGIONS (18 OF 27),ic177_tt,Total Time: IC177,200.113,-0.071
+TÜRKIYE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.83,-0.108
+TÜRKIYE,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.027,-0.108
+TÜRKIYE,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.079,-0.108
+TÜRKIYE,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.345,-0.108
+TÜRKIYE,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.184,-0.108
+TÜRKIYE,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.285,-0.108
+TÜRKIYE,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.285,-0.108
+TÜRKIYE,ic177_tt,Total Time: IC177,658.675,-0.108
+AUSTRALIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.832,-0.087
+AUSTRALIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.065,-0.087
+AUSTRALIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.199,-0.087
+AUSTRALIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.285,-0.087
+AUSTRALIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.015,-0.087
+AUSTRALIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.343,-0.087
+AUSTRALIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.373,-0.087
+AUSTRALIA,ic177_tt,Total Time: IC177,662.772,-0.087
+MALAYSIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.669,-0.077
+MALAYSIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.038,-0.077
+MALAYSIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.015,-0.077
+MALAYSIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.211,-0.077
+MALAYSIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.041,-0.077
+MALAYSIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.076,-0.077
+MALAYSIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.098,-0.077
+MALAYSIA,ic177_tt,Total Time: IC177,567.853,-0.077
+MALTA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.97,-0.132
+MALTA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.053,-0.132
+MALTA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.297,-0.132
+MALTA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.478,-0.132
+MALTA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.169,-0.132
+MALTA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.437,-0.132
+MALTA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.557,-0.132
+MALTA,ic177_tt,Total Time: IC177,285.324,-0.132
+ESTONIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.103,-0.11
+ESTONIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.227,-0.11
+ESTONIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.007,-0.11
+ESTONIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.276,-0.11
+ESTONIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.187,-0.11
+ESTONIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.258,-0.11
+ESTONIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.181,-0.11
+ESTONIA,ic177_tt,Total Time: IC177,549.989,-0.11
+AUSTRIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.967,-0.088
+AUSTRIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.097,-0.088
+AUSTRIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.079,-0.088
+AUSTRIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.32,-0.088
+AUSTRIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.081,-0.088
+AUSTRIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.321,-0.088
+AUSTRIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.268,-0.088
+AUSTRIA,ic177_tt,Total Time: IC177,403.188,-0.088
+SAUDI ARABIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.366,-0.028
+SAUDI ARABIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",-0.72,-0.028
+SAUDI ARABIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.926,-0.028
+SAUDI ARABIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-1.2,-0.028
+SAUDI ARABIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-1.023,-0.028
+SAUDI ARABIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-1.192,-0.028
+SAUDI ARABIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-1.222,-0.028
+SAUDI ARABIA,ic177_tt,Total Time: IC177,1467.072,-0.028
+GERMANY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.057,-0.04
+GERMANY,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.057,-0.04
+GERMANY,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.146,-0.04
+GERMANY,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.29,-0.04
+GERMANY,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.079,-0.04
+GERMANY,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.25,-0.04
+GERMANY,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.228,-0.04
+GERMANY,ic177_tt,Total Time: IC177,267.387,-0.04
+ROMANIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.841,-0.063
+ROMANIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.042,-0.063
+ROMANIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.18,-0.063
+ROMANIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.304,-0.063
+ROMANIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.164,-0.063
+ROMANIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.327,-0.063
+ROMANIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.301,-0.063
+ROMANIA,ic177_tt,Total Time: IC177,507.404,-0.063
+LITHUANIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.977,-0.084
+LITHUANIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.345,-0.084
+LITHUANIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0,-0.084
+LITHUANIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.29,-0.084
+LITHUANIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.024,-0.084
+LITHUANIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.177,-0.084
+LITHUANIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.238,-0.084
+LITHUANIA,ic177_tt,Total Time: IC177,511.84,-0.084
+CROATIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-1.051,-0.107
+CROATIA,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.102,-0.107
+CROATIA,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.081,-0.107
+CROATIA,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.472,-0.107
+CROATIA,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",-0.107,-0.107
+CROATIA,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.401,-0.107
+CROATIA,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.43,-0.107
+CROATIA,ic177_tt,Total Time: IC177,671.204,-0.107
+URUGUAY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.636,-0.082
+URUGUAY,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.172,-0.082
+URUGUAY,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",-0.006,-0.082
+URUGUAY,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.155,-0.082
+URUGUAY,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.146,-0.082
+URUGUAY,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.039,-0.082
+URUGUAY,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.138,-0.082
+URUGUAY,ic177_tt,Total Time: IC177,253.838,-0.082
+KAZAKHSTAN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",-0.541,-0.069
+KAZAKHSTAN,ic177q02ja,"How much time spent: Browse social networks (e.g. [Instagram®], [Facebook®])",0.189,-0.069
+KAZAKHSTAN,ic177q03ja,"How much time spent: Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",0.014,-0.069
+KAZAKHSTAN,ic177q04ja,"How much time spent: Look for practical information online (e.g. find a place, book a train ticket, buy a product)",-0.157,-0.069
+KAZAKHSTAN,ic177q05ja,"How much time spent: Communicate and share digital content on social networks or any communication platform (e.g. [Facebook®], [Instagram®], [Twitter®], emails, chat)",0.055,-0.069
+KAZAKHSTAN,ic177q06ja,"How much time spent: Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",-0.071,-0.069
+KAZAKHSTAN,ic177q07ja,"How much time spent: Create or edit my own digital content (pictures, videos, music, videos, computer programs)",-0.159,-0.069
+KAZAKHSTAN,ic177_tt,Total Time: IC177,1620.265,-0.069

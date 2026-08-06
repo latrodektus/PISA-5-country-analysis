@@ -1,0 +1,240 @@
+---
+title: "Gendered digital life and the STEM-aspiration gap — statistical walkthrough"
+subtitle: "Reviewer-facing companion (80 economies described, 51 modelled, 5 national panels)"
+author: "[authors]"
+date: today
+format:
+  html:
+    toc: true
+    code-fold: true
+    embed-resources: true
+execute: { echo: true, warning: false, message: false }
+---
+
+## How to use this document
+
+This walkthrough reads **only the aggregate model outputs** collected under
+`outputs/<component>/tables/` by `run_all.R` and renders every result and table
+in the manuscript with a note on *what each analysis tests* and *how to read
+it*. **No microdata are read or displayed** — several custodians prohibit any
+redistribution, so the unit of sharing is the model estimate. Reviewers can
+render this file, or read the committed `analysis.html`, with no data access.
+
+Conventions: design-correct inference per panel (BRR-Fay AUS; svyglm UK/DE;
+BRR USA; school-clustered Korea); BH-FDR within pre-specified families
+(**robust** = q < .05, **suggestive** = p < .05 but q ≥ .05); synthesis by
+fixed-effect AND DerSimonian–Laird random-effects with Q, I² and τ; ORs per
++1 SD for standardised predictors.
+
+```{r setup}
+library(knitr)
+tbl <- function(comp, name) {
+  p <- file.path("outputs", comp, "tables", name)
+  if (!file.exists(p)) { warning("Missing: ", p); return(NULL) }
+  utils::read.csv(p, check.names = FALSE)
+}
+kb <- function(d, cap, n = 40) { if (!is.null(d)) kable(head(d, n), caption = cap, row.names = FALSE, digits = 3) }
+## Figures are collected as PNG; show them only if the run produced them, so
+## this document still renders on a machine that has never held the data.
+fig <- function(path, cap) {
+  if (file.exists(path)) include_graphics(path) else
+    cat("*(", cap, " not found — run `run_all.R` first.)*\n", sep = "")
+}
+```
+
+# 1. Phase 1 — the population picture (80 economies)
+
+**What this tests.** Whether the STEM-aspiration gender gap varies with national
+gender equality (the paradox, three operationalisations) and whether it tracks
+the gender segregation of digital life, with the pre-specified robustness
+battery. *Ecological by design: frames, never supports, individual claims.*
+
+```{r phase1}
+kb(tbl("phase1", "gender_equality_paradox_correlations.csv"), "Paradox tests (Table 1 source).")
+kb(tbl("phase1", "tech_aspiration_gap_correlations.csv"), "Digital segregation vs aspiration gap (Table 2 source).")
+kb(tbl("phase1", "tech_aspiration_gap_robustness.csv"), "Robustness battery: BH-FDR, Spearman, GGGI+logGDP partials, leave-one-out, log-OR metric (Table 2 columns).")
+```
+
+# 2. One instrument, 51 economies
+
+**What this tests.** Phase 1 is ecological: it correlates country-level gaps
+with country-level indices, so it cannot support an individual-level claim, and
+the five panels each use their own national questionnaire, so a difference
+between countries could be a difference between instruments rather than between
+societies. This section removes both problems at once. The same harmonised
+individual-level model is fitted separately inside every PISA 2022 economy that
+administered the optional ICT questionnaire — 51 of them — using one instrument,
+one outcome coding and one estimator throughout.
+
+**How to read.** The per-economy table is the raw material; the meta table is
+the summary. Because heterogeneity is substantial, the **prediction interval**
+matters more than the confidence interval: it is the range a new economy's true
+effect would be expected to fall in. Social media is negative in almost every
+economy and its prediction interval excludes 1. Gaming is small and its does
+not, which is the point — gaming's association is not a constant of adolescence
+but something that varies with where it is measured.
+
+The meta-regression asks *why* it varies. If gaming only marks STEM orientation
+where playing is socially distinctive, the association should weaken where
+gaming is common and strengthen where it is more sharply divided by sex.
+
+```{r ind52}
+kb(tbl("phase1", "ind52_meta.csv"), "Pooled across 51 economies: RE estimate, Hartung-Knapp interval, prediction interval, heterogeneity.")
+kb(tbl("phase1", "ind52_metaregression.csv"), "Meta-regression: does the gaming association depend on how prevalent and how sex-divided gaming is in that economy?")
+kb(tbl("phase1", "ind52_decomposition.csv"), "Per economy: exposure distributions by sex, observed gap, and the share that closes under equalised digital use.", n = 60)
+kb(tbl("phase1", "ind52_decomposition_meta.csv"), "The decomposition pooled across economies.")
+kb(tbl("phase1", "ind52_country_coefs.csv"), "Per-economy coefficients (provenance for the two tables above).", n = 60)
+```
+
+## 2.1 Is it just achievement?
+
+**What this tests.** Adolescents who game may simply be better at science, in
+which case the association is a proxy for attainment rather than orientation.
+Refitting with science achievement in the model answers that; plausible values
+are pooled by Rubin's rules so the imputation uncertainty is carried properly.
+
+**How to read.** Compare the unadjusted and adjusted columns. Gaming surviving
+adjustment means it is not a proxy for attainment. A term that does *not*
+survive should not be argued for.
+
+```{r ind52_achievement}
+kb(tbl("phase1", "ind52_achievement_comparison.csv"), "Unadjusted vs achievement-adjusted, focal terms.")
+kb(tbl("phase1", "ind52_achievement_meta.csv"), "Achievement-adjusted pooled estimates.")
+```
+
+# 3. The five country cases
+
+**What this tests.** One harmonised model per panel (gaming, social media,
+total time where constructible; narrow professional-STEM outcome, health
+separate), under each producer's design, with FDR within the technology family,
+technology × gender interactions, and sex-stratified estimates. Sources for
+Tables 3–4.
+
+```{r countries}
+kb(tbl("australia", "p2_aspiration_rate_by_gender_brr_fay.csv"), "Australia: aspiration rates by sex (narrow spine).")
+kb(tbl("australia", "p2_aspiration_full_model_brr_fay.csv"), "Australia: harmonised model (BRR-Fay).")
+kb(tbl("uk", "mcs_full_model.csv"), "UK: harmonised model (svyglm).")
+kb(tbl("uk", "mcs_diary_robustness.csv"), "UK: diary (dose) robustness — affinity vs minutes.")
+kb(tbl("uk", "mcs_diary_selection_and_within_subsample.csv"), "UK: diary-completion selection + within-subsample re-fit (closes the selection alternative).")
+kb(tbl("germany", "neps_full_model.csv"), "Germany: harmonised model.")
+kb(tbl("usa", "usa_full_model.csv"), "USA: harmonised model (BRR).")
+kb(tbl("korea", "kels_full_model.csv"), "Korea: harmonised model (school-clustered; free-text outcome classifier, externally validated: male 16.6% vs PISA 16.4%).")
+kb(tbl("korea", "kels_techtype_gender_interactions.csv"), "Korea: technology × gender interactions.")
+```
+
+# 4. The synthesis (Table 5)
+
+**What this tests.** The manuscript's central claims about universality:
+two-stage FE and RE meta of the harmonised full-sample and low-SES models.
+**How to read.** I² ≈ 0 → the effect is homogeneous across societies (quote
+either estimate); large I² → genuinely context-dependent (quote RE, report
+Q/I²/τ). The full-sample `gaming_z:genderMale` row is the powered
+gender-moderation test (~53,000 adolescents).
+
+```{r synthesis}
+kb(tbl("pooled", "meta_fullsample_main_fe_re.csv"), "Full-sample main effects: FE + RE with heterogeneity.")
+kb(tbl("pooled", "meta_fullsample_interactions_fe_re.csv"), "Full-sample interaction model: the powered gender-moderation test.")
+kb(tbl("pooled", "meta_lowses_main_fe_re.csv"), "Low-SES main effects (k = 5), FE + RE.")
+kb(tbl("pooled", "meta_lowses_interactions_fe_re.csv"), "Low-SES interaction model (k = 5).")
+kb(tbl("pooled", "pooled_percountry_main_coefs.csv"), "Per-country low-SES inputs to the pooling (provenance).", n = 60)
+```
+
+# 5. Inference when there are only five studies
+
+**What this tests.** Section 4 pools with DerSimonian–Laird and normal
+intervals. With k = 5 and I² between 84 and 94%, that combination is known to
+be too confident: it treats τ² as if it were known, and the normal interval
+ignores the error in having estimated it. Everything already reported is
+re-pooled here under inference suited to a small, heterogeneous set.
+
+**How to read.** REML replaces the moment-based τ². Hartung–Knapp intervals use
+a *t* distribution with k − 1 degrees of freedom, and are usually wider — that
+width is the honest answer, not a failure. Prediction intervals say where a
+sixth country would be expected to land. The leave-one-out table exists because
+Korea anchors both the social-media result and the gaming null, so the obvious
+question is whether either survives dropping it.
+
+The interaction table reports **bounds**, not an equivalence test. We considered
+two one-sided tests and abandoned them: the smallest effect size of interest
+would have been chosen by us rather than derived from anything, which makes the
+verdict a restatement of the threshold. Section 6 tests the same claim on
+magnitude instead.
+
+```{r smallk}
+kb(tbl("pooled", "meta_reml_hk_fullsample_main.csv"), "Full-sample main effects: REML τ², Hartung-Knapp and prediction intervals, Q-profile bounds on τ² and I².")
+kb(tbl("pooled", "meta_reml_hk_fullsample_int.csv"), "Full-sample interaction model, re-pooled.")
+kb(tbl("pooled", "meta_reml_hk_lowses_main.csv"), "Low-SES main effects, re-pooled.")
+kb(tbl("pooled", "meta_reml_hk_lowses_int.csv"), "Low-SES interaction model, re-pooled.")
+kb(tbl("pooled", "meta_leave_one_out.csv"), "Leave-one-country-out: shift in the pooled estimate and in I² when each country is dropped.", n = 60)
+kb(tbl("pooled", "meta_interaction_bounds.csv"), "Gaming × sex: what the interval excludes, stated directly.")
+```
+
+# 6. How much of the gap does gendered digital life actually account for?
+
+**What this tests.** The manuscript is framed around a **gap**, but the models
+estimate slopes and interactions, and neither answers the framing question. A
+sex interaction is not needed for unequal exposure to relate to a gap: if gaming
+carries the same slope for boys and girls but boys game far more, the exposure
+difference can still be associated with one. So the estimand has to be built
+explicitly — the observed gap, the gap predicted when girls are given boys'
+digital-use distributions, and the difference between them. All on the
+probability scale by g-computation, because logistic coefficients are
+non-collapsible and comparing adjusted with unadjusted odds ratios cannot answer
+this.
+
+**How to read.** `explained_pp` is percentage points of the gap that close;
+the percentage column is that as a share. It is small. That is the paper's
+central negative result, and section 6.1 says what would have to be true for
+the opposite conclusion.
+
+```{r decomposition}
+kb(tbl("pooled", "decomp_exposure_by_sex.csv"), "Step 1: the exposure gaps the argument depends on, by sex.")
+kb(tbl("pooled", "decomp_marginal_probabilities.csv"), "Step 2: sex-specific average marginal probabilities of aspiring.")
+kb(tbl("pooled", "decomp_gap_by_country.csv"), "Step 3: observed gap, equalised gap, and the portion explained.")
+kb(tbl("pooled", "decomp_gap_percentages.csv"), "The same as a share of each country's gap.")
+kb(tbl("pooled", "decomp_gap_meta.csv"), "Pooled across the five panels.")
+```
+
+## 6.1 What the recruitment claim would require
+
+**What this tests.** The lever argument says gaming can be used to draw girls
+into STEM. Testing that by asking whether an interaction is statistically
+distinguishable from zero answers a different question. The substantive question
+is one of magnitude: how strong would gaming's association among girls have to
+be, for closing the exposure gap to close a meaningful share of the aspiration
+gap?
+
+**How to read.** Compare the required slope with the slope actually observed
+*and* with the upper limit of its confidence interval. If the requirement sits
+far outside what the data can support, the claim fails on magnitude however the
+significance test lands. The 25% and 50% targets come from the policy claim, not
+from us — which is exactly what the abandoned equivalence threshold could not
+say for itself.
+
+```{r requiredslope}
+kb(tbl("pooled", "required_slope_for_lever.csv"), "Required female gaming slope to close 25% and 50% of each gap, against the observed slope and its upper bound.")
+```
+
+# 7. Figures
+
+```{r figures, out.width="100%"}
+fig("outputs/phase1/figures/ind52/figA_caterpillar_51_economies.png", "Figure A")
+fig("outputs/phase1/figures/ind52/figB_metaregression_gaming_culture.png", "Figure B")
+fig("outputs/phase1/figures/ind52/figC_gap_decomposition_51.png", "Figure C")
+fig("outputs/phase1/figures/ind52/figD_achievement_sensitivity.png", "Figure D")
+```
+
+Manuscript figures, built from these same aggregate tables:
+
+```{r msfigures, out.width="100%"}
+fig("outputs/figures/manuscript/fig1_population_signal.png", "Figure 1")
+fig("outputs/figures/manuscript/fig2_five_societies_one_spine.png", "Figure 2")
+fig("outputs/figures/manuscript/fig3_gradient.png", "Figure 3")
+fig("outputs/figures/manuscript/fig4_synthesis_taxonomy.png", "Figure 4")
+```
+
+# Session information
+
+```{r si}
+sessionInfo()
+```

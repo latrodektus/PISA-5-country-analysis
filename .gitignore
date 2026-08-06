@@ -1,0 +1,63 @@
+# ============================================================================
+# DATA MUST NEVER BE COMMITTED.
+# This project analyses six datasets under six separate access agreements:
+# PISA 2022 (OECD, public), LSAY Y15 with linked VET/HEIMS records (NCVER/ADA),
+# MCS (UK Data Service End-User Licence), NEPS SC4 (LIfBi Data Use Agreement),
+# HSLS:09 (NCES, public) and KELS 2013 (NILE/KEDI). Several prohibit any
+# redistribution outright. The data live OUTSIDE this repository (under
+# PROJECT_ROOT) and outputs/ holds aggregate model estimates only -- but these
+# rules block every common microdata format anywhere in the repo, as a second
+# line of defence against accidental copies.
+# ============================================================================
+
+# Microdata / statistical data formats -- blocked everywhere in the repo
+*.dta
+*.sav
+*.zsav
+*.sas7bdat
+*.rds
+*.rda
+*.RData
+*.parquet
+*.feather
+*.dat
+*.por
+
+# Any accidental copy of the data directories
+raw_data/
+processed_data/
+**/raw_data/
+**/processed_data/
+
+# CSVs are blocked by default (unit-record extracts are often CSVs)...
+*.csv
+# ...EXCEPT the aggregate model outputs, which are the point of this repo
+!outputs/**/*.csv
+# ...and EXCEPT the deposited country-covariate inputs, which are country-level
+# published statistics, not records about people. See README "Deposited inputs".
+!inputs/gggi_2022_template.csv
+
+# R litter
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# Quarto render litter (the rendered analysis.html is fine to commit;
+# intermediate caches are not)
+/.quarto/
+analysis_files/
+*_cache/
+
+# OS litter
+.DS_Store
+Thumbs.db
+
+# submission documents stay private (never commit to the public repo)
+cover_letter*
+
+# copyrighted source documents: cite, never redistribute
+inputs/source_documents/
+
+# manuscript drafts stay out of the public repo (root only, so that
+# outputs/figures/manuscript/ is still collected and committed)
+/manuscript*

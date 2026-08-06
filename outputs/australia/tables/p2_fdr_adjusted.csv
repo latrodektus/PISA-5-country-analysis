@@ -1,0 +1,21 @@
+"family","term","term_label","odds_ratio","p_value","q_value_BH","survives_FDR05"
+"tech exposures (full model)","game_collab_online_freq_z_imp","collaborative online games",1.33845121535082,3.15227440019706e-15,1.57613720009853e-14,TRUE
+"tech exposures (full model)","game_online_social_freq_z_imp","online games/social networks",0.892030054144774,0.000471657974567016,0.00117914493641754,TRUE
+"tech exposures (full model)","social_comm_z","social_comm_z",0.948605007567151,0.239509003627916,0.399181672713193,FALSE
+"tech exposures (full model)","game_one_player_freq_z_imp","one-player games",1.024368708934,0.509047067452846,0.636308834316057,FALSE
+"tech exposures (full model)","total_digital_z","total_digital_z",1.02166871984389,0.663078124142938,0.663078124142938,FALSE
+"tech x gender interactions","genderMale:total_digital_z","male respondent x total_digital_z",1.23792747362552,0.0446702532164405,0.223351266082202,FALSE
+"tech x gender interactions","genderMale:game_one_player_freq_z_imp","male respondent x one-player games",0.90500810691991,0.190361693870161,0.325925249207872,FALSE
+"tech x gender interactions","genderMale:social_comm_z","male respondent x social_comm_z",0.885509791461921,0.195555149524723,0.325925249207872,FALSE
+"tech x gender interactions","genderMale:game_collab_online_freq_z_imp","male respondent x collaborative online games",1.08724515073534,0.457308231331313,0.571635289164141,FALSE
+"tech x gender interactions","genderMale:game_online_social_freq_z_imp","male respondent x online games/social networks",1.00147816799626,0.986857416091426,0.986857416091426,FALSE
+"tech exposures within Female","game_collab_online_freq_z_imp","collaborative online games",1.23820256945718,0.0365673038566347,0.182836519283174,FALSE
+"tech exposures within Female","game_online_social_freq_z_imp","online games/social networks",0.86674918205966,0.0998690319514416,0.194507418357185,FALSE
+"tech exposures within Female","total_digital_z","total_digital_z",0.862292968903593,0.116704451014311,0.194507418357185,FALSE
+"tech exposures within Female","game_one_player_freq_z_imp","one-player games",1.10092475876732,0.169549288039513,0.211936610049391,FALSE
+"tech exposures within Female","social_comm_z","social_comm_z",1.04944049772307,0.518748279003913,0.518748279003913,FALSE
+"tech exposures within Male","game_collab_online_freq_z_imp","collaborative online games",1.34550559417911,4.07646597125515e-12,2.03823298562757e-11,TRUE
+"tech exposures within Male","game_online_social_freq_z_imp","online games/social networks",0.901989373079403,0.0031632046153677,0.00790801153841925,TRUE
+"tech exposures within Male","total_digital_z","total_digital_z",1.10579518874917,0.0772573660458787,0.113125888620212,FALSE
+"tech exposures within Male","social_comm_z","social_comm_z",0.907589347702753,0.0905007108961694,0.113125888620212,FALSE
+"tech exposures within Male","game_one_player_freq_z_imp","one-player games",0.996301129879073,0.929678679160553,0.929678679160553,FALSE

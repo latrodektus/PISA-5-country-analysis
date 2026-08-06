@@ -1,0 +1,78 @@
+variable,label
+bfmj2,Father’s occupational status (ISEI) based on 4-digit human coded ISCO
+bmmj1,Mother’s occupational status (ISEI) based on 4-digit human coded ISCO
+bsmj,Expected occupation status (free response)- 4 digits
+escs,"Index of economic, social and cultural status"
+fl174q02ja,Encountered these during: During classes about social sciences ([national example])
+hisei,Highest parental occupational status (ISEI) based on 4-digit human coded ISCO
+ic173q03ja,How often use [digital resources] in lessons in: [Science]
+ic173q04ja,"How often use [digital resources] in lessons in: [Computer science], [information technology], [informatics] or similar lessons."
+infoseek,Information seeking about future careers (WLE)
+ocod1,ISCO-08 Occupation code - Mother
+ocod2,ISCO-08 Occupation code - Father
+ocod3,ISCO-08 Occupation code - Self
+pa186q07ja,"Out of school, how often child does: Science [club]"
+pa197q01wa,Please answer: Does anybody in your family (including you) work in a [mathematics-related career]?
+pa197q02wa,Please answer: Does your child show an interest in working in a [mathematics-related career]?
+pa197q03wa,Please answer: Do you expect your child will go into a [mathematics-related career]?
+parexpt,Parent’s expectations in child’s career
+pqmcar,Mathematics Career (WLE)
+ps326q03as,Science: Milk  - Q03A (Paper Scored Response)
+ps408q04as,Science: Wild Oat Grass - Q04 (Paper Scored Response)
+ps413q04as,Science: Plastic Age - Q04 (Paper Scored Response)
+ps415q08as,Science: Solar Power Generation (Solar Panels) - Q08 (Paper Scored Response)
+ps466q01as,Science: Forest Fires - Q01 (Paper Scored Response)
+ps478q02as,Science: Antibiotics - Q02 (Paper Scored Response)
+ps498q02as,Science: Experimental Digestion - Q02 (Paper Scored Response)
+ps527q01as,Science: Extinction of the Dinosaurs - Q01 (Paper Scored Response)
+ps527q03as,Science: Extinction of the Dinosaurs - Q03A (Paper Scored Response)
+ps527q04as,Science: Extinction of the Dinosaurs - Q04 (Paper Scored Response)
+ps602q01s,Science: Urban Heat Island Effect - Q01  (Paper Scored Response)
+ps602q04as,Science: Urban Heat Island Effect - Q04A (Paper Scored Response)
+ps610q02as,Science: Brain-Controlled Robotics (Brain Function?) - Q02A (Paper Scored Response)
+ps620q01s,Science: Tornadoes - Q01 (Paper Scored Response)
+ps627q03as,Science: Car Tyres - Q03A (Paper Scored Response)
+ps636q01as,Science: Parchutes - Q01A (Paper Scored Response)
+ps636q04as,Science: Parchutes - Q04A (Paper Scored Response)
+ps638q02as,Science: Oil Spills - Q02A (Paper Scored Response)
+ps638q04as,Science: Oil Spills - Q04 (Paper Scored Response)
+ps7000q01s,Science: Oily birds - Q01 (Paper Scored Response)
+ps7000q2as,Science: Oily birds - Q2A (Paper Scored Response)
+ps7012q1as,Science: First aid - Q1A (Paper Scored Response)
+ps7012q4as,Science: First aid - Q4A (Paper Scored Response)
+ps7013q1as,Science: Ocean currents - Q1A (Paper Scored Response)
+ps7217q1as,Science: Ocean Debris - Q1A (Paper Scored Response)
+ps7220q01s,Science: Natural Gas - Q01 (Paper Scored Response)
+ps7220q2as,Science: Natural Gas - Q2A (Paper Scored Response)
+ps7221q1as,Science: Clean Drinking Water - Q1A (Paper Scored Response)
+ps7221q4as,Science: Clean Drinking Water - Q4A (Paper Scored Response)
+ps7222q1as,Science: Zedland Summer - Q1A (Paper Scored Response)
+pv10scie,Plausible Value 10 in Science
+pv1scie,Plausible Value 1 in Science
+pv2scie,Plausible Value 2 in Science
+pv3scie,Plausible Value 3 in Science
+pv4scie,Plausible Value 4 in Science
+pv5scie,Plausible Value 5 in Science
+pv6scie,Plausible Value 6 in Science
+pv7scie,Plausible Value 7 in Science
+pv8scie,Plausible Value 8 in Science
+pv9scie,Plausible Value 9 in Science
+sc169q01ja,Does your school offer career guidance to students in <national modal grade for 15-year-olds>?
+sc170q01ja,Who has main responsibility for career guidance for [national modal grade for 15-year-olds] students at your school?
+sc171q02ja,Does school offer this info to [national modal grade for 15-year-olds] students: Information about future careers
+sc193q04wa,Do teacher evals impact: A change in the likelihood of career advancement
+sc207q07ja,"Is this offered at your school, and how often offered: Science [club]"
+st004d01t,Student (Standardized) Gender
+st256q06ja,How many of these books at [home]: Books on science
+st268q03ja,Agree/disagree: [Science] is one of my favourite subjects.
+st268q06ja,Agree/disagree: [Science] is easy for me.
+st268q09ja,Agree/disagree: I want to do well in my [science] class.
+st275q04wa,How often at school: Understanding scientific tables presented in an article
+st290q04wa,How confident in math tasks: Understanding scientific tables presented in an article
+st296q03ja,How much time spent on homework in: [Science] homework
+st330q04wa,"To learn about future study/work, have you: I spoke to a [career advisor] at my school."
+st330q05wa,"To learn about future study/work, have you: I spoke to a [career advisor] outside of my school."
+st330q07wa,"To learn about future study/work, have you: I researched the internet for information about careers."
+st334q06ja,How confident about doing: Thinking of many good ideas for science experiments
+st337q07ja,"In your school, how often participate in: Science [club]"
+st338q07ja,"Out of school, how often participate in: Science [club]"

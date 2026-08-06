@@ -1,0 +1,53 @@
+country,item,item_label,female_est,female_se,female_n,male_est,male_se,male_n,gap_girls_minus_boys,gap_se
+THAILAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.042,0.038,4406,3.549,0.05,3997,-0.507,0.051
+BRAZIL,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.797,0.064,5003,4.376,0.048,4913,-0.579,0.045
+UNITED STATES,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.019,0.058,2126,3.704,0.045,2176,-0.685,0.053
+ITALY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.678,0.043,5270,3.435,0.063,5107,-0.757,0.066
+LATVIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.561,0.045,2591,3.55,0.03,2518,-0.989,0.046
+ALBANIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",4.338,0.078,2844,4.951,0.061,2803,-0.613,0.069
+MACAO (CHINA),ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.762,0.026,2128,3.305,0.024,2239,-0.543,0.033
+GREECE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.68,0.06,3123,3.486,0.056,3154,-0.806,0.071
+SWITZERLAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.476,0.051,3173,3.474,0.044,3446,-0.999,0.046
+SWEDEN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.055,0.052,2846,3.885,0.044,2959,-0.829,0.048
+CZECH REPUBLIC,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.666,0.055,4070,3.979,0.043,4112,-1.314,0.062
+HONG KONG (CHINA),ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.07,0.034,2706,3.779,0.049,2904,-0.709,0.053
+ARGENTINA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",4.239,0.081,5460,4.697,0.072,5444,-0.458,0.075
+COSTA RICA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.956,0.052,2891,3.866,0.05,2999,-0.909,0.051
+DENMARK,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.88,0.078,2767,3.888,0.06,2871,-1.008,0.065
+SLOVAK REPUBLIC,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.909,0.06,2647,3.981,0.058,3008,-1.072,0.067
+BELGIUM,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.835,0.074,3958,3.783,0.063,3737,-0.948,0.086
+CHILE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.615,0.071,2751,4.36,0.057,2965,-0.745,0.073
+POLAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.987,0.06,2950,3.738,0.055,2932,-0.751,0.062
+IRELAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.259,0.041,2715,3.213,0.041,2751,-0.954,0.049
+ICELAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.096,0.048,1545,4.153,0.045,1632,-1.057,0.07
+DOMINICAN REPUBLIC,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.7,0.086,3633,4.031,0.077,3118,-0.331,0.061
+PANAMA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.867,0.091,1875,3.298,0.092,1981,-0.431,0.087
+FINLAND,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.779,0.046,4658,3.921,0.044,4924,-1.142,0.047
+JAPAN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.233,0.032,2887,2.929,0.034,2838,-0.696,0.036
+BRUNEI DARUSSALAM,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.686,0.032,2694,3.648,0.033,2727,-0.962,0.048
+HUNGARY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.77,0.045,2964,3.506,0.036,2978,-0.736,0.051
+SLOVENIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.163,0.029,3085,3.398,0.033,3507,-1.234,0.043
+GEORGIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.816,0.082,2804,4.513,0.074,3075,-0.697,0.076
+CHINESE TAIPEI,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.795,0.043,2803,3.449,0.037,2946,-0.653,0.052
+SINGAPORE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.357,0.023,3197,3.265,0.024,3305,-0.909,0.033
+SPAIN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.431,0.029,14572,3.15,0.032,14922,-0.719,0.032
+MOROCCO,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.657,0.067,3276,3.343,0.073,3347,-0.686,0.064
+UNITED KINGDOM,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.059,0.064,5547,3.921,0.057,5710,-0.862,0.076
+BULGARIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.967,0.089,2795,4.468,0.078,3117,-0.5,0.084
+JORDAN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.664,0.081,3966,4.724,0.088,3740,-1.061,0.109
+KOREA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.558,0.034,2997,3.214,0.043,3223,-0.657,0.042
+ISRAEL,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.107,0.064,2551,3.893,0.07,2549,-0.786,0.081
+UKRAINIAN REGIONS (18 OF 27),ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.103,0.104,1760,4.008,0.104,1702,-0.905,0.106
+TÜRKIYE,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.466,0.032,3548,3.296,0.033,3670,-0.83,0.04
+AUSTRALIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.695,0.033,6171,3.527,0.036,6373,-0.832,0.042
+MALAYSIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.818,0.041,3543,3.487,0.034,3407,-0.669,0.041
+MALTA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.133,0.045,1469,4.103,0.045,1510,-0.97,0.065
+ESTONIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.57,0.038,2976,3.673,0.036,3108,-1.103,0.05
+AUSTRIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.705,0.067,2948,3.672,0.059,3032,-0.967,0.068
+SAUDI ARABIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",3.255,0.071,3485,4.622,0.079,3313,-1.366,0.106
+GERMANY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.737,0.055,2568,3.794,0.053,2715,-1.057,0.067
+ROMANIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.875,0.048,3663,3.716,0.057,3584,-0.841,0.049
+LITHUANIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.711,0.035,3517,3.688,0.039,3482,-0.977,0.045
+CROATIA,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.4,0.061,3004,3.451,0.046,3023,-1.051,0.062
+URUGUAY,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",4.159,0.075,3094,4.795,0.061,3189,-0.636,0.064
+KAZAKHSTAN,ic177q01ja,"How much time spent: Play video-games (using my smartphone, a gaming console or an online platform or apps)",2.497,0.027,9510,3.038,0.023,10086,-0.541,0.03
